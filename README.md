@@ -6,7 +6,7 @@ credibility-aware assumption recommendations, and management-ready reporting.
 
 [![Open Live Dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://life-insurance-experience-study-cz5ftpqtyssgvudyuu2ctd.streamlit.app/)
 
-**[Launch the interactive experience-study dashboard →](https://life-insurance-experience-study-cz5ftpqtyssgvudyuu2ctd.streamlit.app/)**
+
 ###### NOTE: No real policyholder information is used.
 
 ## Executive result
